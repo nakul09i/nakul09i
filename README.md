@@ -32,6 +32,12 @@ I build **AI-assisted and full-stack products** with Python, FastAPI, React and 
 > *Still learning. Still building. Still chasing ideas that seem impossible.*
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
+  <img src="./assets/terminal-light.svg" alt="Terminal: nakul-chourey, B.Tech CSE (Blockchain Technology), SATI Vidisha · AI &amp; Full-Stack Developer · Founder, Nayra Forge · blockchain and decentralized AI" width="100%" />
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
   <img src="./assets/divider-light.svg" alt="" width="100%" />
@@ -58,6 +64,14 @@ I build **AI-assisted and full-stack products** with Python, FastAPI, React and 
   </tr>
 </table>
 
+<a href="https://nayra-forge.apps.grok.bot">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/nayra-banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/nayra-banner-light.svg" />
+  <img src="./assets/nayra-banner-light.svg" alt="Nayra Forge: Creative, Web, Performance Ads. Agency-grade Reels, posters, websites and ad setups for startups, campus events and brands. Visit Nayra Forge." width="100%" />
+</picture>
+</a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
@@ -74,6 +88,20 @@ I build **AI-assisted and full-stack products** with Python, FastAPI, React and 
 | 🦊 | **MetaMask Community Builder Night & Ideathon**, Oct 2026 |
 | ☁️ | **GDG Cloud Bhopal**, Community & Social Media Contributor (DevFest 2026 campaign) |
 | 🎓 | **GDG on Campus, SATI**, Technical Assistant · **E-Cell SATI**, Technical Team Member |
+
+
+## 🎟️ Volunteer · Web3 Events
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/volunteer-web3-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/volunteer-web3-light.svg" />
+  <img src="./assets/volunteer-web3-light.svg" alt="Volunteer at IBW 2026 (India Blockchain Week), Fairmont Mumbai, 1–2 Nov 2026 · Volunteer at Devcon 8, Jio World Convention Centre, Mumbai, 3–6 Nov 2026" width="100%" />
+</picture>
+
+| Role | Event | Venue | When |
+|---|---|---|---|
+| 🙋 **Volunteer** | **IBW 2026**, India Blockchain Week · Web3 | Fairmont Mumbai | 1–2 Nov 2026 |
+| 🙋 **Volunteer** | **Devcon 8** · Web3 | Jio World Convention Centre, Mumbai | 3–6 Nov 2026 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -97,6 +125,20 @@ I build **AI-assisted and full-stack products** with Python, FastAPI, React and 
 </div>
 
 Also working with **SQL, REST APIs, pytest, DSA, Generative AI and AI/ML fundamentals**, and on the blockchain side **SHA-256 Merkle-tree provenance**, **post-quantum trust concepts** and **Bittensor**.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/skills-orbit-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/skills-orbit-light.svg" />
+  <img src="./assets/skills-orbit-light.svg" alt="Skills constellation: Python, TypeScript, JavaScript, React, FastAPI, Kotlin, Next.js, Tailwind, Docker, Firebase, SQLite, Git, Figma and Bittensor orbiting NC" width="100%" />
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/blockchain-chain-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/blockchain-chain-light.svg" />
+  <img src="./assets/blockchain-chain-light.svg" alt="Blockchain ledger: Blockchain Technology, SHA-256 Merkle tree, provenance ledger, post-quantum trust concepts, decentralized AI, Bittensor" width="100%" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
