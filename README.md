@@ -1,225 +1,170 @@
-# Nakul chourey
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=320&text=Nakul%20Chourey&fontAlign=50&fontAlignY=38&fontSize=75&desc=Software%20Developer%20|%20AI%20Enthusiast%20|%20Linux%20Explorer&descAlignY=60&animation=twinkling&color=gradient"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-light.svg" alt="Nakul Chourey — AI & Full-Stack Developer · Blockchain Technology · SATI Vidisha" width="100%" />
+</picture>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=30&duration=2500&pause=1000&color=00FFFF&center=true&vCenter=true&width=1000&lines=Welcome+to+my+Digital+Universe;Software+Developer;Artificial+Intelligence+Enthusiast;Linux+Explorer;Future+Tech+Entrepreneur;Building+Projects+Every+Day;Always+Learning+Always+Building"/>
+<br/>
 
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=nakul09i&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge"/>
-
-<img src="https://img.shields.io/github/followers/nakul09i?style=for-the-badge&color=blue"/>
-
-<img src="https://img.shields.io/github/stars/nakul09i?style=for-the-badge&color=yellow"/>
+<a href="https://github.com/nakul09i"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/nakul-chourey-29i"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/nakul.cse/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://x.com/nakul9i"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://linktr.ee/NakulCSE"><img src="https://img.shields.io/badge/Linktree-22B573?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree" /></a>
+<a href="https://nayra-forge.apps.grok.bot"><img src="https://img.shields.io/badge/Nayra%20Forge-6D28D9?style=for-the-badge" alt="Nayra Forge" /></a>
 
 </div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-light.svg" alt="" width="100%" />
+</picture>
 
-<h2 align="center">🌐 Connect With Me</h2>
+## 👋 Who I am
 
-<div align="center">
+I'm **Nakul Chourey**, a **B.Tech CSE (Blockchain Technology)** student at **SATI Vidisha** (2025–2029), based in Vidisha / Bhopal, Madhya Pradesh.
 
-<a href="https://github.com/nakul09i">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+I build **AI-assisted and full-stack products** with Python, FastAPI, React and TypeScript, and I explore **blockchain and decentralized AI**. I'm the **Founder of Nayra Forge**, a creative, web and performance-ads studio under **N Corp**, and I stay active in developer communities as a **Technical Assistant at GDG on Campus, SATI** and a **Community & Social Media Contributor at GDG Cloud Bhopal**.
 
-<a href="https://www.linkedin.com/in/nakul-chourey-29i">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+> *Still learning. Still building. Still chasing ideas that seem impossible.*
 
-<a href="https://www.instagram.com/nakul.cse/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-light.svg" alt="" width="100%" />
+</picture>
 
-<a href="https://x.com/nakul9i">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-</a>
+## 🏗️ Nayra Forge & N Corp
 
-<a href="https://linktr.ee/NakulCSE">
-<img src="https://img.shields.io/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white"/>
-</a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚒️ Nayra Forge</h3>
+      <p><b>Creative · Web · Performance Ads</b></p>
+      <p>A studio building agency-grade Reels, posters, websites and ad setups for startups, campus events and brands.</p>
+      <a href="https://nayra-forge.apps.grok.bot"><img src="https://img.shields.io/badge/Visit%20Nayra%20Forge-6D28D9?style=for-the-badge" alt="Visit Nayra Forge" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧭 N Corp</h3>
+      <p><b>Parent company</b></p>
+      <p>Ventures under N Corp:</p>
+      <p>
+        <code>Nayra Forge</code> <code>NeuroCraft</code> <code>Hackord</code> <code>DevCrafts</code> <code>Nayra Circle</code>
+      </p>
+    </td>
+  </tr>
+</table>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-light.svg" alt="" width="100%" />
+</picture>
 
----
+## 🏆 Achievements & Community
 
-# 🚀 About Me
+| | |
+|---|---|
+| 🥇 | **1st Rank, IIT Indore E-Summit (DevCrafts)**, Aug 2026, with **Team Neutron** |
+| 🤝 | **HackCord**, built and presented with a student team at **FLUX Wave 2.0, SATI** |
+| 🧠 | **HackQuest / Bittensor** learning journey: decentralized AI, miners, validators and subnets |
+| 🦊 | **MetaMask Community Builder Night & Ideathon**, Oct 2026 |
+| ☁️ | **GDG Cloud Bhopal**, Community & Social Media Contributor (DevFest 2026 campaign) |
+| 🎓 | **GDG on Campus, SATI**, Technical Assistant · **E-Cell SATI**, Technical Team Member |
 
-```yaml
-Name: Nakul Chourey
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-light.svg" alt="" width="100%" />
+</picture>
 
-Role: Software Developer
-
-Education: B.Tech Student
-
-Location: India
-
-Passion:
-  - Artificial Intelligence
-  - Software Development
-  - Linux
-  - Open Source
-  - Entrepreneurship
-
-Learning:
-  - Data Structures & Algorithms
-  - Python
-  - Linux
-  - Machine Learning
-
-Mission:
-  Build impactful technology products.
-
-Motto:
-  Code • Create • Innovate • Repeat
-```
-
----
-
-# ⚡ Tech Arsenal
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Linux-Enthusiast-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-
-<img src="https://img.shields.io/badge/Open%20Source-Lover-3DA639?style=for-the-badge&logo=opensourceinitiative&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-Explorer-FF6F00?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Google-Tech%20Explorer-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-
-</div>
-
----
-
-# 💻 Tech Stack
+## 🧰 Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,bash,linux,git,github,vscode"/>
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=python,ts,js,kotlin,java,c" alt="Python, TypeScript, JavaScript, Kotlin, Java, C" />
+
+**Web & Backend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,fastapi,firebase,sqlite" alt="React, Next.js, Vite, Tailwind CSS, FastAPI, Firebase, SQLite" />
+
+**Tools & Platforms**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,figma,vercel" alt="Git, GitHub, Docker, Linux, VS Code, Figma, Vercel" />
 
 </div>
 
----
+Also working with **SQL, REST APIs, pytest, DSA, Generative AI and AI/ML fundamentals**, and on the blockchain side **SHA-256 Merkle-tree provenance**, **post-quantum trust concepts** and **Bittensor**.
 
-# 🎯 Current Missions
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-light.svg" alt="" width="100%" />
+</picture>
 
-- 🚀 Build Real World Projects
-- 🤖 Explore Artificial Intelligence
-- 🐧 Master Linux
-- 💻 Become Strong in DSA
-- 🌎 Contribute to Open Source
-- 🏆 Participate in Hackathons
-- 📚 Learn Something New Daily
+## 🚀 Featured Projects
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ NeuroCraft</h3>
+      <p><b>AI-assisted cybersecurity analysis & post-quantum trust platform</b></p>
+      <p>Multi-engine security analysis with a FastAPI backend and React/TypeScript frontend that inspects files, audits websites and produces explainable risk scores. Includes a post-quantum trust engine and a SHA-256 Merkle-tree provenance ledger for tamper-evident reports.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>SQLite</code> <code>Docker</code></p>
+      <a href="https://github.com/nakul09i/NeuroCraft">Code ↗</a> · <a href="https://neurocraft-psi.vercel.app">Live Demo ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📦 DevCraft, Team Neutron</h3>
+      <p><b>Offline-first smart order management (Android)</b></p>
+      <p>Android app that turns conversational Hindi/English/Hinglish order messages into structured orders stored locally. <b>Won 1st Rank at IIT Indore E-Summit (DevCrafts)</b> with Team Neutron.</p>
+      <p><code>Kotlin</code> <code>Jetpack Compose</code> <code>Material 3</code> <code>Room/SQLite</code></p>
+      <a href="https://github.com/nakul09i/DevCraft">Code ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧑‍💻 HackCord (Hackord)</h3>
+      <p><b>Collaborative hackathon workspaces & dev rooms</b></p>
+      <p>Platform where developers discover hackathons, create project rooms with HD video calls and track live GitHub repos. Built and presented at FLUX Wave 2.0, SATI.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>Tailwind CSS</code></p>
+      <a href="https://github.com/nakul09i/Hackord">Code ↗</a> · <a href="https://hackord.vercel.app">Live Demo ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 AI Comparison Report</h3>
+      <p><b>AI tools comparison dashboard</b></p>
+      <p>Comparison dashboard that analyzes and ranks AI tools by accuracy, bias, censorship, use cases and pricing, to help people pick the right AI tool.</p>
+      <p><code>HTML</code></p>
+      <a href="https://github.com/nakul09i/ai_com_ncorp">Code ↗</a>
+    </td>
+  </tr>
+</table>
 
-# 📊 GitHub Analytics
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-light.svg" alt="" width="100%" />
+</picture>
+
+## 📬 Let's Connect
+
+Open to **internships, collaborations, hackathon teams** and **Nayra Forge projects**.
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=nakul09i&show_icons=true&theme=tokyonight"/>
+<a href="mailto:choureynakul@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/nakul-chourey-29i"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/nakul.cse/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://x.com/nakul9i"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://linktr.ee/NakulCSE"><img src="https://img.shields.io/badge/Linktree-22B573?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree" /></a>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nakul09i&layout=compact&theme=tokyonight"/>
+<br/><br/>
 
-</div>
-
----
-
-# 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nakul09i&theme=tokyonight"/>
-
-</div>
-
----
-
-# 📈 Detailed Profile Statistics
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nakul09i&theme=tokyonight"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img src="./assets/footer-light.svg" alt="Thanks for stopping by" width="100%" />
+</picture>
 
 </div>
-
----
-
-# 🏆 Achievement Wall
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=nakul09i&theme=radical&row=2&column=4"/>
-
-</div>
-
----
-
-# 🌌 Contribution Activity
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=nakul09i&theme=tokyo-night)](https://github.com/nakul09i)
-
----
-
-# 🚀 Featured Repositories
-
-### 🤖 AI Projects
-Artificial Intelligence and Machine Learning experiments.
-
-### 📚 DSA Roadmap
-Data Structures & Algorithms solutions and notes.
-
-### 🐧 Linux Notes
-Commands, scripts, and Linux resources.
-
-### 💻 Python Projects
-Automation tools and useful applications.
-
-### 🌐 Portfolio Website
-My personal portfolio and achievements.
-
-### 🎓 College Labs
-Academic assignments and practical work.
-
----
-
-# ☕ Developer Facts
-
-```text
-⚡ I turn coffee into code
-🚀 Dreaming Big, Building Bigger
-🤖 Curious about AI
-🐧 Linux Enthusiast
-🌎 Lifelong Learner
-💡 Passionate About Technology
-```
-
----
-
-# 🎯 2026 Goals
-
-- ✅ Build 25+ Projects
-- ✅ Master Linux
-- ✅ Learn Machine Learning
-- ✅ Become Strong in DSA
-- ✅ Contribute to Open Source
-- ✅ Participate in Hackathons
-- ✅ Build Startup-Level Products
-
----
-
-<div align="center">
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=24&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=900&lines=Thanks+For+Visiting+My+Profile!;Happy+Coding!;Keep+Learning+Keep+Building!;See+You+Again+Developer!;Code+Create+Innovate+Repeat"/>
-
-<br><br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=footer&text=See%20You%20Again!&fontSize=35&fontColor=ffffff&animation=twinkling&color=gradient"/>
-
-</div>
-
-

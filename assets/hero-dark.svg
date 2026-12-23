@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-label="Nakul Chourey — AI and Full-Stack Developer, Blockchain Technology, SATI Vidisha">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#161B2E"/></linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6366F1"/><stop offset="0.5" stop-color="#A855F7"/><stop offset="1" stop-color="#EC4899"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="5s" repeatCount="indefinite"/></linearGradient>
+    <radialGradient id="orb1"><stop offset="0" stop-color="#818CF8" stop-opacity="0.55"/><stop offset="1" stop-color="#818CF8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orb2"><stop offset="0" stop-color="#F472B6" stop-opacity="0.45"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orb3"><stop offset="0" stop-color="#38BDF8" stop-opacity="0.35"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#818CF8" stroke-opacity="0.14" stroke-width="1"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="998" height="338" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="340" fill="url(#bg)"/>
+    <rect width="1000" height="340" fill="url(#grid)"/>
+    <circle cx="860" cy="80" r="220" fill="url(#orb1)"><animate attributeName="cx" values="860;800;860" dur="9s" repeatCount="indefinite"/><animate attributeName="cy" values="80;140;80" dur="11s" repeatCount="indefinite"/></circle>
+    <circle cx="960" cy="300" r="200" fill="url(#orb2)"><animate attributeName="cx" values="960;900;960" dur="10s" repeatCount="indefinite"/></circle>
+    <circle cx="640" cy="330" r="170" fill="url(#orb3)"><animate attributeName="cy" values="330;290;330" dur="8s" repeatCount="indefinite"/></circle>
+    <rect width="1000" height="340" fill="url(#shine)"/>
+
+    <!-- animated orbit mark -->
+    <g transform="translate(850 170)">
+      <circle r="92" fill="none" stroke="#A5B4FC" stroke-opacity="0.25" stroke-width="1.5"/>
+      <ellipse rx="92" ry="34" fill="none" stroke="#A5B4FC" stroke-opacity="0.35" stroke-width="1.5" transform="rotate(-25)"/>
+      <ellipse rx="92" ry="34" fill="none" stroke="#A5B4FC" stroke-opacity="0.35" stroke-width="1.5" transform="rotate(35)"/>
+      <g><circle r="92" fill="none"/><circle cx="92" cy="0" r="6" fill="#6366F1"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></g>
+      <g transform="rotate(-25)"><g><circle cx="92" cy="0" r="5" fill="#A855F7"/><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="9s" repeatCount="indefinite"/></g></g>
+      <g transform="rotate(35)"><g><circle cx="-92" cy="0" r="4.5" fill="#EC4899"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="15s" repeatCount="indefinite"/></g></g>
+      <circle r="46" fill="url(#brand)"><animate attributeName="r" values="46;49;46" dur="3s" repeatCount="indefinite"/></circle>
+      <text y="13" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="#FFFFFF" letter-spacing="-1">NC</text>
+    </g>
+
+    <rect x="70" y="44" width="46" height="5" rx="2.5" fill="url(#brand)"/>
+    <text x="70" y="80" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#A8B3C2" letter-spacing="3">HELLO, I'M</text>
+    <text x="68" y="160" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="62" font-weight="800" fill="#F0F6FC" letter-spacing="-1.5">Nakul Chourey</text>
+    <text x="70" y="196" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#A8B3C2">Still learning. Still building. Still chasing ideas that seem impossible.</text>
+  <text x="70" y="236" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#A5B4FC" opacity="0">AI &amp; Full-Stack Developer<animate attributeName="opacity" values="1;1;0;0" keyTimes="0.0000;0.2150;0.2450;1.0000" dur="12s" repeatCount="indefinite"/></text>
+  <text x="70" y="236" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#A5B4FC" opacity="0">Blockchain Technology @ SATI Vidisha<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.2550;0.2850;0.4650;0.4950;1.0000" dur="12s" repeatCount="indefinite"/></text>
+  <text x="70" y="236" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#A5B4FC" opacity="0">Founder, Nayra Forge<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.5050;0.5350;0.7150;0.7450;1.0000" dur="12s" repeatCount="indefinite"/></text>
+  <text x="70" y="236" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#A5B4FC" opacity="0">Building N Corp ventures<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.0000;0.7550;0.7850;0.9800;1.0000" dur="12s" repeatCount="indefinite"/></text>
+  <g><rect x="70" y="268" rx="15" width="121" height="30" fill="#161B22" stroke="#30363D"/><text x="130.5" y="288" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#C9D1D9">SATI Vidisha</text></g>
+  <g><rect x="201" y="268" rx="15" width="152" height="30" fill="#161B22" stroke="#30363D"/><text x="277" y="288" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#C9D1D9">GDG Cloud Bhopal</text></g>
+  <g><rect x="363" y="268" rx="15" width="258" height="30" fill="#161B22" stroke="#30363D"/><text x="492" y="288" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#C9D1D9">IIT Indore E-Summit · 1st Rank</text></g>
+  <g><rect x="631" y="268" rx="15" width="114" height="30" fill="#161B22" stroke="#30363D"/><text x="688" y="288" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#C9D1D9">Nayra Forge</text></g>
+  <g><rect x="755" y="268" rx="15" width="76" height="30" fill="#161B22" stroke="#30363D"/><text x="793" y="288" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#C9D1D9">N Corp</text></g>
+  </g>
+  <rect x="1" y="1" width="998" height="338" rx="22" fill="none" stroke="#30363D" stroke-width="2"/>
+</svg>
