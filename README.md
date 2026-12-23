@@ -104,7 +104,159 @@ Also working with **SQL, REST APIs, pytest, DSA, Generative AI and AI/ML fundame
   <img src="./assets/divider-light.svg" alt="" width="100%" />
 </picture>
 
+## 📈 GitHub Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contributions-light.svg" />
+  <img src="./assets/contributions-light.svg" alt="Contribution activity: 94 contributions in the last year, shown as a calendar and monthly bars" width="100%" />
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
+  <img src="./assets/languages-light.svg" alt="Languages in public repositories: Python 36.0%, Kotlin 28.2%, TypeScript 22.8%, JavaScript 5.4%, CSS 4.5%, HTML 2.9%, Makefile 0.2%" width="100%" />
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/timeline-light.svg" />
+  <img src="./assets/timeline-light.svg" alt="Project timeline of public repositories from November 2025 to December 2026" width="100%" />
+</picture>
+
+<details>
+<summary><b>📅 See contribution numbers by month</b></summary>
+<br/>
+
+| Month | Contributions |
+|---|---:|
+| Jan 2026 | 11 |
+| Feb 2026 | 0 |
+| Mar 2026 | 0 |
+| Apr 2026 | 0 |
+| May 2026 | 0 |
+| Jun 2026 | 14 |
+| Jul 2026 | 0 |
+| Aug 2026 | 39 |
+| Sep 2026 | 26 |
+| Oct 2026 | 2 |
+| Nov 2026 | 0 |
+| Dec 2026 | 2 |
+| <b>Total, last year</b> | <b>94</b> |
+
+Busiest day: <b>36 contributions on 30 Aug 2026</b>. Active on 16 days. Source: public GitHub contribution calendar, 21 Dec 2025 to 23 Dec 2026.
+
+</details>
+
+<details>
+<summary><b>🧬 See language breakdown</b></summary>
+<br/>
+
+| Language | Bytes | Share |
+|---|---:|---:|
+| Python | 640,539 | 36.0% |
+| Kotlin | 502,264 | 28.2% |
+| TypeScript | 406,253 | 22.8% |
+| JavaScript | 95,864 | 5.4% |
+| CSS | 79,921 | 4.5% |
+| HTML | 51,236 | 2.9% |
+| Makefile | 3,634 | 0.2% |
+
+Counted from GitHub's language data for original public repositories. The forks `Hackord` and `rag-workshop-app`, and `ai-comparison-report` (a duplicate of `ai-comparison-reportz`), are left out.
+
+</details>
+
+<details>
+<summary><b>🗂️ Browse all 16 public repositories</b></summary>
+<br/>
+
+| Repository | Created | Main language | ⭐ |
+|---|---|---|---:|
+| [NeuroCraft](https://github.com/nakul09i/NeuroCraft) | 8 Sep 2026 | Python | 1 |
+| [DevCraft](https://github.com/nakul09i/DevCraft) | 29 Aug 2026 | Kotlin | 0 |
+| [Hackord](https://github.com/nakul09i/Hackord) (fork) | 1 Aug 2026 | TypeScript | 0 |
+| [rag-workshop-app](https://github.com/nakul09i/rag-workshop-app) (fork) | 8 Aug 2026 | TypeScript | 0 |
+| [ai_com_ncorp](https://github.com/nakul09i/ai_com_ncorp) | 25 Jan 2026 | HTML | 0 |
+| [aicom01](https://github.com/nakul09i/aicom01) | 25 Jan 2026 | TypeScript | 0 |
+| [ai-comparison-reportz](https://github.com/nakul09i/ai-comparison-reportz) | 18 Jan 2026 | JavaScript | 0 |
+| [ai-comparison-report](https://github.com/nakul09i/ai-comparison-report) | 18 Jan 2026 | JavaScript | 0 |
+| [nakul09i](https://github.com/nakul09i/nakul09i) (profile) | 14 Jun 2026 | n/a | 0 |
+| [Nakul.cse](https://github.com/nakul09i/Nakul.cse) | 13 Jun 2026 | n/a | 0 |
+| [apaar-trust](https://github.com/nakul09i/apaar-trust) | 28 Oct 2026 | n/a | 0 |
+| [kvshr](https://github.com/nakul09i/kvshr) | 9 Oct 2026 | n/a | 0 |
+| [buildathon](https://github.com/nakul09i/buildathon) | 15 Sep 2026 | n/a | 0 |
+| [fun](https://github.com/nakul09i/fun) | 14 Jun 2026 | n/a | 0 |
+| [aicom_001](https://github.com/nakul09i/aicom_001) | 25 Jan 2026 | n/a | 0 |
+| [testiN](https://github.com/nakul09i/testiN) | 3 Nov 2025 | n/a | 0 |
+
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-light.svg" alt="" width="100%" />
+</picture>
+
 ## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+  <a href="https://github.com/nakul09i/NeuroCraft">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-neurocraft-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-neurocraft-light.svg" />
+      <img src="./assets/card-neurocraft-light.svg" alt="NeuroCraft: AI security and post-quantum trust platform. Open repository." width="100%" />
+    </picture>
+  </a>
+    </td>
+    <td width="50%" align="center">
+  <a href="https://github.com/nakul09i/DevCraft">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-devcraft-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-devcraft-light.svg" />
+      <img src="./assets/card-devcraft-light.svg" alt="DevCraft: 1st Rank, IIT Indore E-Summit. Open repository." width="100%" />
+    </picture>
+  </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+  <a href="https://github.com/nakul09i/Hackord">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-hackord-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-hackord-light.svg" />
+      <img src="./assets/card-hackord-light.svg" alt="Hackord: hackathon rooms, FLUX Wave 2.0. Open repository." width="100%" />
+    </picture>
+  </a>
+    </td>
+    <td width="50%" align="center">
+  <a href="https://github.com/nakul09i/ai_com_ncorp">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-aicomparison-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-aicomparison-light.svg" />
+      <img src="./assets/card-aicomparison-light.svg" alt="AI Comparison Report: AI tools comparison dashboard. Open repository." width="100%" />
+    </picture>
+  </a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>🔍 More about these projects</b></summary>
+<br/>
+
+- **NeuroCraft**: multi-engine security analysis, explainable risk scores, post-quantum trust engine and a SHA-256 Merkle-tree provenance ledger. [Live demo](https://neurocraft-psi.vercel.app)
+- **DevCraft**: offline-first Android app that turns Hindi/English/Hinglish order messages into structured orders. Built with Team Neutron.
+- **HackCord (Hackord)**: hackathon discovery, project rooms with HD video calls and live GitHub repo tracking. [Live demo](https://hackord.vercel.app)
+- **AI Comparison Report**: ranks AI tools by accuracy, bias, censorship, use cases and pricing.
+
+</details>
+
 
 <table>
   <tr>
@@ -140,6 +292,12 @@ Also working with **SQL, REST APIs, pytest, DSA, Generative AI and AI/ML fundame
     </td>
   </tr>
 </table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-light.svg" alt="" width="100%" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
