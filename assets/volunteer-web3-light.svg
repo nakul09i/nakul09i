@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="312" viewBox="0 0 1000 312" role="img" aria-label="Volunteer, Web3 events: Volunteer at Devcon 8, Jio World Convention Centre, Mumbai, 3-6 Nov 2026; Volunteer at IBW 2026 (India Blockchain Week), Fairmont Mumbai, 1-2 Nov 2026">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBFBFF"/><stop offset="1" stop-color="#F1F0FF"/></linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6366F1"/><stop offset="0.5" stop-color="#A855F7"/><stop offset="1" stop-color="#EC4899"/></linearGradient>
+    <radialGradient id="orb1"><stop offset="0" stop-color="#818CF8" stop-opacity="0.4"/><stop offset="1" stop-color="#818CF8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orb2"><stop offset="0" stop-color="#F472B6" stop-opacity="0.32"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#6366F1" stroke-opacity="0.10" stroke-width="1"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="998" height="310" rx="22"/></clipPath>
+    <linearGradient id="c1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366F1"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+    <linearGradient id="c2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A855F7"/><stop offset="1" stop-color="#EC4899"/></linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6366F1" stop-opacity="0"/><stop offset="0.5" stop-color="#A855F7"/><stop offset="1" stop-color="#EC4899" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="4s" repeatCount="indefinite"/></linearGradient>
+  </defs>  <g clip-path="url(#clip)">
+    <rect width="1000" height="312" fill="url(#bg)"/>
+    <rect width="1000" height="312" fill="url(#grid)"/>
+    <rect x="0" y="0" width="1000" height="4" fill="url(#brand)"/>
+    <circle cx="140" cy="40" r="190" fill="url(#orb1)"><animate attributeName="cx" values="140;220;140" dur="11s" repeatCount="indefinite"/></circle>
+    <circle cx="900" cy="300" r="180" fill="url(#orb2)"><animate attributeName="cx" values="900;820;900" dur="9s" repeatCount="indefinite"/></circle>
+    <text x="44" y="48" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#4F46E5">VOLUNTEER · WEB3 EVENTS</text>
+    <text x="956" y="48" text-anchor="end" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#6B7280">Mumbai · November 2026</text>
+    <g transform="translate(40 70)">
+      <rect x="0.75" y="0.75" width="438.5" height="212.5" rx="18" fill="#FFFFFF" stroke="#E4E6F5" stroke-width="1.5"/>
+      <rect x="0" y="0" width="440" height="6" rx="3" fill="url(#c2)"/>
+      <rect x="0" y="0" width="440" height="6" rx="3" fill="url(#sweep)" opacity="0.9"/>
+      <rect x="26" y="26" width="126" height="30" rx="15" fill="url(#c2)"/>
+      <circle cx="44" cy="41" r="4.5" fill="#FFFFFF"><animate attributeName="opacity" values="1;0.35;1" dur="1.8s" begin="0.0s" repeatCount="indefinite"/></circle>
+      <text x="57" y="46" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1.2" fill="#FFFFFF">VOLUNTEER</text>
+      <text x="26" y="104" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.8" fill="#111827">IBW 2026</text>
+      <text x="26" y="132" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#4F46E5">India Blockchain Week</text>
+      <g transform="translate(26 166)">
+        <path d="M8 0 a8 8 0 0 1 8 8 c0 6 -8 14 -8 14 s-8 -8 -8 -14 a8 8 0 0 1 8 -8 z" fill="none" stroke="#4B5563" stroke-width="2"/>
+        <circle cx="8" cy="8" r="2.8" fill="#4B5563"/>
+        <text x="26" y="13" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#4B5563">Fairmont Mumbai</text>
+      </g>
+      <g transform="translate(290 26)">
+        <rect width="124" height="30" rx="15" fill="#EEF0FF" stroke="#E0E3F5" stroke-width="1.2"/>
+        <text x="62" y="20" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">1–2 Nov 2026</text>
+      </g>
+      <g transform="translate(378 148)">
+        <circle r="34" fill="url(#c2)" opacity="0.14"><animate attributeName="r" values="30;38;30" dur="3.2s" begin="0.0s" repeatCount="indefinite"/></circle>
+        <circle r="26" fill="none" stroke="url(#c2)" stroke-width="2" stroke-dasharray="4 6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/></circle>
+        <circle r="19" fill="url(#c2)"/>
+        <path d="M-8 1 l5 5 l11 -12" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g transform="translate(520 70)">
+      <rect x="0.75" y="0.75" width="438.5" height="212.5" rx="18" fill="#FFFFFF" stroke="#E4E6F5" stroke-width="1.5"/>
+      <rect x="0" y="0" width="440" height="6" rx="3" fill="url(#c1)"/>
+      <rect x="0" y="0" width="440" height="6" rx="3" fill="url(#sweep)" opacity="0.9"/>
+      <rect x="26" y="26" width="126" height="30" rx="15" fill="url(#c1)"/>
+      <circle cx="44" cy="41" r="4.5" fill="#FFFFFF"><animate attributeName="opacity" values="1;0.35;1" dur="1.8s" begin="1.6s" repeatCount="indefinite"/></circle>
+      <text x="57" y="46" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1.2" fill="#FFFFFF">VOLUNTEER</text>
+      <text x="26" y="104" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.8" fill="#111827">Devcon 8</text>
+      <text x="26" y="132" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#4F46E5">Ethereum developer conference</text>
+      <g transform="translate(26 166)">
+        <path d="M8 0 a8 8 0 0 1 8 8 c0 6 -8 14 -8 14 s-8 -8 -8 -14 a8 8 0 0 1 8 -8 z" fill="none" stroke="#4B5563" stroke-width="2"/>
+        <circle cx="8" cy="8" r="2.8" fill="#4B5563"/>
+        <text x="26" y="13" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#4B5563">Jio World Convention Centre, Mumbai</text>
+      </g>
+      <g transform="translate(290 26)">
+        <rect width="124" height="30" rx="15" fill="#EEF0FF" stroke="#E0E3F5" stroke-width="1.2"/>
+        <text x="62" y="20" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111827">3–6 Nov 2026</text>
+      </g>
+      <g transform="translate(378 148)">
+        <circle r="34" fill="url(#c1)" opacity="0.14"><animate attributeName="r" values="30;38;30" dur="3.2s" begin="1.6s" repeatCount="indefinite"/></circle>
+        <circle r="26" fill="none" stroke="url(#c1)" stroke-width="2" stroke-dasharray="4 6"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/></circle>
+        <circle r="19" fill="url(#c1)"/>
+        <path d="M-8 1 l5 5 l11 -12" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <line x1="482" y1="177.0" x2="518" y2="177.0" stroke="url(#brand)" stroke-width="3" stroke-dasharray="4 4"><animate attributeName="stroke-dashoffset" from="0" to="-16" dur="0.9s" repeatCount="indefinite"/></line>
+    <circle cx="500" cy="177.0" r="7" fill="#FBFBFF" stroke="#A855F7" stroke-width="2.5"><animate attributeName="r" values="6;8.5;6" dur="2.4s" repeatCount="indefinite"/></circle>
+  </g>
+  <rect x="1" y="1" width="998" height="310" rx="22" fill="none" stroke="#E4E6F5" stroke-width="2"/>
+</svg>

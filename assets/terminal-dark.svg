@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="344" viewBox="0 0 1000 344" role="img" aria-label="Terminal: nakul-chourey — AI &amp; Full-Stack Developer, B.Tech CSE (Blockchain Technology) SATI Vidisha, Founder Nayra Forge, blockchain and decentralized AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#161B2E"/></linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6366F1"/><stop offset="0.5" stop-color="#A855F7"/><stop offset="1" stop-color="#EC4899"/></linearGradient>
+    <radialGradient id="orb1"><stop offset="0" stop-color="#818CF8" stop-opacity="0.5"/><stop offset="1" stop-color="#818CF8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orb2"><stop offset="0" stop-color="#F472B6" stop-opacity="0.40"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#818CF8" stroke-opacity="0.14" stroke-width="1"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="998" height="342" rx="22"/></clipPath>
+    <clipPath id="tc0"><rect x="0" y="0" width="0" height="344"><animate attributeName="width" values="0;0;62;62" keyTimes="0;0.0549;0.1007;1" dur="10.92s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="tc1"><rect x="0" y="0" width="0" height="344"><animate attributeName="width" values="0;0;130;130" keyTimes="0;0.2015;0.2848;1" dur="10.92s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="tc2"><rect x="0" y="0" width="0" height="344"><animate attributeName="width" values="0;0;130;130" keyTimes="0;0.4176;0.5009;1" dur="10.92s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>  <g clip-path="url(#clip)">
+    <rect width="1000" height="344" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1000" height="4" fill="url(#brand)"/>
+    <rect x="14" y="16" width="972" height="314" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+    <path d="M14 30 a14 14 0 0 1 14 -14 h944 a14 14 0 0 1 14 14 v22 h-972 z" fill="#161B22"/>
+    <line x1="14" y1="52" x2="986" y2="52" stroke="#30363D" stroke-width="1.5"/>
+    <circle cx="38" cy="34" r="6" fill="#FF5F57"/><circle cx="58" cy="34" r="6" fill="#FEBC2E"/><circle cx="78" cy="34" r="6" fill="#28C840"/>
+    <text x="500.0" y="39" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#8B949E">nakul@github — zsh</text>
+    <g><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.8901;0.9451;0.9908;1" dur="10.92s" repeatCount="indefinite"/>
+      <text x="44" y="86" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#A5B4FC">nakul@github:~$</text>
+      <g transform="translate(200 0)"><text x="0" y="86" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#E6EDF3" clip-path="url(#tc0)">whoami</text></g>
+      <text x="62" y="117" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#C9D1D9" opacity="0">nakul-chourey  ·  B.Tech CSE (Blockchain Technology), SATI Vidisha<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.1236;0.1465;1" dur="10.92s" repeatCount="indefinite"/></text>
+      <text x="44" y="154" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#A5B4FC">nakul@github:~$</text>
+      <g transform="translate(200 0)"><text x="0" y="154" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#E6EDF3" clip-path="url(#tc1)">cat roles.txt</text></g>
+      <text x="62" y="185" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#C9D1D9" opacity="0">AI &amp; Full-Stack Developer<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3397;0.3626;1" dur="10.92s" repeatCount="indefinite"/></text>
+      <text x="62" y="216" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#C9D1D9" opacity="0">Founder, Nayra Forge  ·  Building N Corp ventures<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.3397;0.3626;1" dur="10.92s" repeatCount="indefinite"/></text>
+      <text x="44" y="253" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#A5B4FC">nakul@github:~$</text>
+      <g transform="translate(200 0)"><text x="0" y="253" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#E6EDF3" clip-path="url(#tc2)">cat focus.txt</text></g>
+      <text x="62" y="284" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#C9D1D9" opacity="0">Blockchain &amp; decentralized AI  ·  SHA-256 Merkle-tree provenance<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5559;0.5788;1" dur="10.92s" repeatCount="indefinite"/></text>
+      <text x="62" y="315" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" fill="#C9D1D9" opacity="0">Bittensor  ·  post-quantum trust concepts<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.5559;0.5788;1" dur="10.92s" repeatCount="indefinite"/></text>
+      <text x="44" y="356" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#A5B4FC" opacity="0">nakul@github:~$<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.6337;0.6520;1" dur="10.92s" repeatCount="indefinite"/></text>
+      <rect x="200" y="341" width="10" height="19" fill="#A5B4FC" opacity="0"><animate attributeName="opacity" values="0;0;1;0;1;0;1" keyTimes="0;0.6337;0.6520;0.7070;0.7619;0.8168;1" dur="10.92s" repeatCount="indefinite"/></rect>
+    </g>
+  </g>
+  <rect x="1" y="1" width="998" height="342" rx="22" fill="none" stroke="#30363D" stroke-width="2"/>
+</svg>
